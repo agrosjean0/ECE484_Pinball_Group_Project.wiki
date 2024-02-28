@@ -1,4 +1,4 @@
-# Welcome to the ECE484_Pinball_Group_Project wiki!
+# ECE 484 Group Pinball Project Proposal
 ### Members: Alecea Grosjean, 
 ### The Goal
 The goal of our team is to use our knowledge of embedded and electromechanical systems to modify a cardboard Pinbox 3000. Each member will build an element of the whole system which will result in a complete working game that is enjoyable to the user. The main goal we hope to accomplish with the creation of our machine is to reach a balance of difficulty for the user with success so that the game is enjoyable. 
