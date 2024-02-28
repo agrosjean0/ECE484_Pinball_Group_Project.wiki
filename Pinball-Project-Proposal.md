@@ -1,4 +1,4 @@
-# Members: Alecea Grosjean, 
+## Members: Alecea Grosjean, 
 ### The Goal
 The goal of our team is to use our knowledge of embedded and electromechanical systems to modify a cardboard Pinbox 3000. Each member will build an element of the whole system which will result in a complete working game that is enjoyable to the user. The main goal we hope to accomplish with the creation of our machine is to reach a balance of difficulty for the user with success so that the game is enjoyable. 
 <!--[[https://live.staticflickr.com/4750/39972471591_6b8fd2e09c_b.jpg|alt=Pinbox 3000]]-->
