@@ -8,6 +8,6 @@ Pinball machines have been a source of enjoyment since the 1930s. The gameplay o
 Display (Alecea) - The purpose of the display for this project is in its ability to clearly communicate real-time events in the playfield to the user. Our main OLED display will start with directions for how the game is played. When the game starts, the 7-segment display will indicate the score of the user based on data collected by other sensors in the playfield that record events such as when a ball has been scored or the user loses. Communication with the other sensors on the playfield will be a major objective of this portion of the project. At the moment we plan to utilize a 7-Segment display controlled by an Arduino Uno which additionally communicates over SPI protocol (by a nrf24l01 transceiver module) with a separate Uno which will track the state of the playfield including events such as scoring and losing the ball in the drain.  Additionally, the display is necessary for the success of the project since it provides details for the user so they can find success in playing the game. <br>
 <br>Flippers & Plunger (Jimmy) -
 <br>Playfield (Ethan) - 
-<br>Michael feel free to add what you want here
+<br>Ball return (Michael) - 
 ### Timeline
 This project will be presented Thursday, May 9th. This gives us approximately two months to accomplish the aforementioned deliverables. Should we have additional time we plan to incorporate more artistic elements to the game such as colored lights and sounds to enhance the enjoyment of the game for the user. 
