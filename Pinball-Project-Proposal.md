@@ -10,5 +10,21 @@ Display (Alecea) - The purpose of the display for this project is in its ability
 
 <br>Playfield (Ethan) - The playfield is where the game happens, so it is the main factor in determining the fun of the game. The features planned are additional holes, bumpers, paths, IR sensors, and a servo at the exit of the plunger. The holes will have servos to block them depending on the game state. The paths will be made of cardboard, and are there to serve as ways to change the game state by using IR sensors. The servo at the end of the plunger path is meant to add some skill to timing the plunger shot, which is important since we intend to make “losing” at specific times a part of the game. <br>
 <br>Ball return (Yuxuan Deng) - The design of the recovery device aims to achieve quick retrieval of the pinball after it falls and transport it to the plunge. When the pinball falls, sensors will detect it and trigger the control system. We plan to use an electric motor as the driving mechanism for the transport device. When the pinball is detected to have fallen into the recovery device, the electric motor will be activated to transport the pinball from the recovery device to the plunge. Additionally, we will add a switch for users to restart the game. The entire recovery system will also communicate with other sensors to reset the user's score each time the switch is pressed.
+### Components 
+###### Score Display
+* (1) 4 digit 7-Segment-Display Score Display
+
+<img src="https://m.media-amazon.com/images/I/51jLsNIAo0L._SX522_.jpg" alt="OLED" width="175px" height="100px">
+
+* (1) 74HC595N - 8-Bit Shift Registers with 3-State Output
+
+<img src="https://m.media-amazon.com/images/I/61g3ZlNzYmL._SX522_.jpg" alt="OLED" width="200px" height="200px">
+
+* (4) 1kOhm resistors
+###### Instruction Display
+128x64 Pixel OLED Display Module
+
+  <img src="https://m.media-amazon.com/images/I/61xyeCat0pL._SL1010_.jpg" alt="OLED" width="200px" height="200px">
+
 ### Timeline
 This project will be presented Thursday, May 9th. This gives us approximately two months to accomplish the aforementioned deliverables. Should we have additional time we plan to incorporate more artistic elements to the game such as colored lights and sounds to enhance the enjoyment of the game for the user. 
