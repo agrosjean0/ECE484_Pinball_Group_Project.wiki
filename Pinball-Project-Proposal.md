@@ -43,7 +43,7 @@ Display (Alecea) - The purpose of the display for this project is in its ability
 
 IR Sensor
 
-  <img src="https://3.bp.blogspot.com/-lsoo2fWn52k/VxXAMa7CxwI/AAAAAAAAA-w/Mr5yJg-Sxc4IueMcpcC9Rwne59ZfGB-ZQCK4B/s1600/IR%2BProximity%2BSensor.jpg" alt="" width="200px" height="200px">
+  <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.easyelectronics.in%2Fimage%2Fcache%2Fcatalog%2Fir-sensor_2048x2048-1000x1000.jpg" alt="" width="200px" height="200px">
 
 ### Timeline
 This project will be presented Thursday, May 9th. This gives us approximately two months to accomplish the aforementioned deliverables. Should we have additional time we plan to incorporate more artistic elements to the game such as colored lights and sounds to enhance the enjoyment of the game for the user. 
