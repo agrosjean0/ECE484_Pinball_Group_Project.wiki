@@ -26,5 +26,15 @@ Display (Alecea) - The purpose of the display for this project is in its ability
 
   <img src="https://m.media-amazon.com/images/I/61xyeCat0pL._SL1010_.jpg" alt="OLED" width="200px" height="200px">
 
+###### Plunger
+5V 10N Electromagnet Solenoid 
+
+  <img src="https://m.media-amazon.com/images/I/41gUKh5GDJL._AC_.jpg" alt="" width="200px" height="200px">
+
+###### Flippers
+25g Servo Max Speed 0.10 sec / 60 °
+
+  <img src="https://m.media-amazon.com/images/I/510IFkpEzmS._AC_SX679_.jpg" alt="" width="200px" height="200px">
+
 ### Timeline
 This project will be presented Thursday, May 9th. This gives us approximately two months to accomplish the aforementioned deliverables. Should we have additional time we plan to incorporate more artistic elements to the game such as colored lights and sounds to enhance the enjoyment of the game for the user. 
