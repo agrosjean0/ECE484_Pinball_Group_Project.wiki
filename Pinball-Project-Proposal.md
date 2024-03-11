@@ -49,4 +49,4 @@ IR Sensor
 This project will be presented Thursday, May 9th. This gives us approximately two months to accomplish the aforementioned deliverables. Should we have additional time we plan to incorporate more artistic elements to the game such as colored lights and sounds to enhance the enjoyment of the game for the user. 
 
 The following Gantt chart highlights the plans of the members and what they will accomplish in the next few months: 
-![image](https://github.com/agrosjean0/ECE484_Pinball_Group_Project/assets/92696445/0c07fb0f-1208-43ae-adea-84a0a2f2f0de)
+![image](https://github.com/agrosjean0/ECE484_Pinball_Group_Project/assets/92696445/8ecd3e86-393c-4b5f-b733-339bc07aaab4)
