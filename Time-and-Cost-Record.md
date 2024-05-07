@@ -9,7 +9,12 @@
 * 5/5  - 2 hours
 * 5/6  - 3 hours
 * 5/7  - 2 hours 
+<br>
 Total: 16.5 hours 
+
+### Ethan
+
+### Jimmy
 
 ## Bill of Materials Spreadsheet
 |         Item          |  Qty  |  Total Cost |
