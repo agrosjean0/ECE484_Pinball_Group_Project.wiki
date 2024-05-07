@@ -16,6 +16,8 @@ Total: 16.5 hours
 
 ### Jimmy
 
+### Overall hours: ???
+
 ## Bill of Materials Spreadsheet
 |         Item          |  Qty  |  Total Cost |
 |-----------------------|-------|-------------|
