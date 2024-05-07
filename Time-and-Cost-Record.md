@@ -1,5 +1,25 @@
 # 
 ## Time Record Spreadsheet
-Add spreadsheet
+### Alecea 
+* 4/4 - 2 hours
+* 4/11 - 2 hours
+* 4/18 - 2 hours
+* 4/25 - 3 hours
+* 5/2  - 0.5 hours
+* 5/5  - 2 hours
+* 5/6  - 3 hours
+* 5/7  - 2 hours 
+Total: 16.5 hours 
+
 ## Bill of Materials Spreadsheet
-add spreadsheet
+|         Item          |  Qty  |  Total Cost |
+|-----------------------|-------|-------------|
+|     Arduino Uno       |   2   |    $55.20   |
+|     LCD Display       |   1   |    $ 8.99   |
+|   7-Segment Display   |   1   |    $ 1.50   |
+|        Piezo          |   1   |    $ 1.90   |
+|   220 kOhm Resistor   |   1   |    $ 0.90   |
+|       IR Sensors      |   4   | 
+|        Wires          |  N/A  | 
+|     Hot Glue Gun      |   1   | 
+|   Hot Glue Sticks     | 1 Bag | 
