@@ -26,7 +26,7 @@ Total: 16.5 hours
 |   7-Segment Display   |   1   |    $ 1.50   |
 |        Piezo          |   1   |    $ 1.90   |
 |   220 kOhm Resistor   |   1   |    $ 0.90   |
-|       IR Sensors      |   4   | 
-|        Wires          |  N/A  | 
-|     Hot Glue Gun      |   1   | 
-|   Hot Glue Sticks     | 1 Bag | 
+|       IR Sensors      |   4   |             |
+|        Wires          |  N/A  |             |
+|     Hot Glue Gun      |   1   |             |
+|   Hot Glue Sticks     | 1 Bag |             |
