@@ -9,8 +9,9 @@
 * 5/5  - 2 hours
 * 5/6  - 3 hours
 * 5/7  - 2 hours 
+* 5/9  - 1 hour
 <br>
-Total: 16.5 hours 
+Total: 17.5 hours 
 
 ### Ethan
 
