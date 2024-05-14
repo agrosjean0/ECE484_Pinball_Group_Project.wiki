@@ -31,7 +31,7 @@ The code called scoreboard.ino can be uploaded to the Arduino controlling the sc
 
 Additionally, I used the tones library to play sounds based on which sensor is passed. I am not musically inclined so I found the tone for the good sound and changed a few tones for my liking, for the bad sound effect I came up with that myself. 
 
-Finally, I had to create separate functions for each digit 0-9 I wanted displayed on the 7-segment display. I 
+Finally, I had to create separate functions for each digit 0-9 I wanted displayed on the 7-segment display. I created each of these and made a case statement so that based on the score retrieved from the playfield controller each digit is collected and printed based off of the logic of the case statement. 
 
 ## Playfield Elements
 
