@@ -1,4 +1,45 @@
 # Report
 
-## what we need to do
-It should show what you have built, describe it, possibly describe the process in a design diary, reference works used, differentiate what you have done from other designs (libraries, kits, tutorials, etc.), provide analysis of your design with visuals, and include multimedia forms to help deliver the report.
+# How to Build Our Pinball Machine
+
+## Display / Scoreboard
+The display and scoreboard design consists of two Arduinos utilized for separate purposes, displaying the directions and indicating the results of the gameplay. 
+
+### The Directions Display
+The directions display consists of a 16x2 LCD Screen that consistently scrolls to display a given message. It displays 6 steps for the user so they understand how the game works before gameplay. The wiring can be seen below with its physical look on the machine. 
+|    TinkerCad Wiring Diagram     |         Physical Wiring         |
+| ------------------------------- | ------------------------------- |
+|![tinker1](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/23e6c0c0-ac64-4396-9a8a-211a7f780575)| ![directions](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/ee13a502-5a01-4c9c-9aaf-281a6e9dfe67) |
+
+The code called LCD.ino can be uploaded to the Arduino controlling the LCD. The code uses the LCD Crystal library to take a string variable and loop through the string and print the characters so that it appears to be scrolling. It's very basic code, but it functions perfectly. I reduced the delay in the loop to increase the speed of printing the results. 
+
+### The Score Board 
+The score board consists of a piezo and 4 digit 7-segment display to indicate results from the playfield to the user.  
+|    TinkerCad Wiring Diagram     |         Physical Wiring         |
+| ------------------------------- | ------------------------------- |
+|![tinker2](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/fa013d2c-d9d0-4fad-9ea6-de05aadda30b)|![score](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/caa1cef7-ef82-4647-85c4-9f04538ed0da)|
+
+4 IR sensors in the playfield can identify motion. These sensors communicate with my controller through I2C communication.
+Three of the controllers are "good". These can be found in each of the holes and one is in the ramp on the playfield. When the ball goes in either of these holes or passes the ramp a "good" sound effect is played on the piezo and the score is updated by one. 
+
+![IMG_6391](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/8d491e4b-6c76-4262-ab09-534e981568c1)
+
+The 4th sensor can be found underneath the cover for the drain. When a ball is lost down the drain this sensor sends an update to my scoreboard that the player lost a ball. A "bad" sound effect is played, and the player gets one point. When this sensor is passed three times, the score is reset and the game can begin again. 
+![bummer](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/63f540b6-21f5-4acf-81d6-e2da8f268ad3)
+
+The code called scoreboard.ino can be uploaded to the Arduino controlling the scoreboard and piezo. This code receives alternating pieces of information from the playfield controller. It receives the score calculated within the controller based on the results of the IR sensors. Additionally, it sends one of these numerical values: 3, 23, 4, 24, 5, 25, 6, or 26. These help to indicate which sensor identified motion. For example, both 3 and 23 indicate motion on the sensor by the drain, however we had to toggle between these values each time that the sensor was passed so we could identify when the same sensor is passed twice since the communication continually sends the same data until another sensor is triggered and the score is updated. 
+
+Additionally, I used the tones library to play sounds based on which sensor is passed. I am not musically inclined so I found the tone for the good sound and changed a few tones for my liking, for the bad sound effect I came up with that myself. 
+
+Finally, I had to create separate functions for each digit 0-9 I wanted displayed on the 7-segment display. I 
+
+## Playfield Elements
+
+## Flippers
+
+# References
+* [Implementing I2C Protocol for Arduino](https://docs.arduino.cc/learn/communication/wire/)
+* [7-Segment Display Wiring & Starting Code](https://projecthub.arduino.cc/SAnwandter1/programming-4-digit-7-segment-led-display-5c4617)
+* [LCD Wiring & Starting Code](https://docs.arduino.cc/learn/electronics/lcd-displays/)
+* [Tones.h Constants](https://www.tutorialspoint.com/arduino/arduino_tone_library.htm)
+* [Tone Arduino Library](https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/)
