@@ -40,7 +40,7 @@ Total: 16 hours
 ## Bill of Materials Spreadsheet
 |         Item          |  Qty  |  Total Cost |
 |-----------------------|-------|-------------|
-|     Arduino Uno       |   3   |    $82.80   |
+|     Arduino Uno       |   4   |    $109.32  |
 |     LCD Display       |   1   |    $ 8.99   |
 |   7-Segment Display   |   1   |    $ 1.50   |
 |        Piezo          |   1   |    $ 1.90   |
@@ -48,4 +48,6 @@ Total: 16 hours
 |       IR Sensors      |   4   |    $ 4.66   |
 |        Wires          |  N/A  |             |
 |     Hot Glue Gun      |   1   |             |
-|   Hot Glue Sticks     | 1 Bag |             |
+|   Terminal Blocks     |   6   |    $10.53   |
+|   Power Supply        |   1   |    $22.99   |
+|   Car Door Actuator   |   6   |    $25.98   |
