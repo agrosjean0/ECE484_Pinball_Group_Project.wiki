@@ -53,6 +53,16 @@ Physical Playfield (Bottom)
 The two sensors near the holes detect when the user successfully hit the ball into the hole. The sensor at the top awards 1 point when triggered, but since the one at the bottom is more blocked by the obstacles, it awards 2 points. 
 
 ## Flippers
+Car door actuators drive the flippers. These actuators require 12 volts and 10 amps. 
+
+![IMG_5007-transformed](https://github.com/agrosjean0/ECE484_Pinball_Group_Project/assets/92701723/55ec3e17-3f7e-47d9-9c0a-313fcc50b701)
+
+In the diagram above each element of the Flipper system is labeled by color and letter. The first element is four relays (Label A) which change the polarity of each actuator. These relays are controlled by an Arduino Uno (Label B). The system organizes 5V and 12V sources via terminal blocks (Label D). Relays (Label C) control the 12V source going to both actuators. These relays ensure that both actuators are never kept powered. They also help ensure that only one actuator is powered at a time. The final element (Label E) is a 12-volt and 5v power source that powers all the previous elements. To ensure enough current is supplied to each of these elements a mix of 12 awg, 18awg, and 22awg wire is used.
+
+![IMG_5010_copy-transformed](https://github.com/agrosjean0/ECE484_Pinball_Group_Project/assets/92701723/71c376ee-5afe-4a5f-9054-0f10cc39157c)
+
+Pictured above (Label A) are the actuators which are mounted to the pinball machine using brass rods and healthy amounts of hot glue. The Arduino Uno controls the switching of all of the previously described relays. The program is a loop that first checks if the right button is being pressed if it is then between a series of delays the relays are arranged to pull the actuator back, fire it forward, and then pull it back again the loop then checks the condition of the left side. The program is named flippers.ino.
+
 
 # References
 * [Implementing I2C Protocol for Arduino](https://docs.arduino.cc/learn/communication/wire/)
