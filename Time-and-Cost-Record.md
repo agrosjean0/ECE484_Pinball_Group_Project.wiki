@@ -47,7 +47,8 @@ Total: 16 hours
 |   220 kOhm Resistor   |   1   |    $ 0.90   |
 |       IR Sensors      |   4   |    $ 4.66   |
 |        Wires          |  N/A  |             |
-|     Hot Glue Gun      |   1   |             |
 |   Terminal Blocks     |   6   |    $10.53   |
 |   Power Supply        |   1   |    $22.99   |
 |   Car Door Actuator   |   6   |    $25.98   |
+
+### Total: $186.77
