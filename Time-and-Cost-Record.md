@@ -25,8 +25,17 @@ Total: 17.5 hours
 Total: 16 hours 
 
 ### Jimmy
+* 4/4 - 2 hours
+* 4/11 - 2 hours
+* 4/18 - 2 hours
+* 4/25 - 3 hours
+* 5/2  - 1 hour
+* 5/6  - 2 hours
+* 5/9  - 4 hours
+<br>
+Total: 16 hours 
 
-### Overall hours: ???
+### Overall hours: 49.5
 
 ## Bill of Materials Spreadsheet
 |         Item          |  Qty  |  Total Cost |
