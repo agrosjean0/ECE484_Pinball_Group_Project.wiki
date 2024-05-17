@@ -34,6 +34,23 @@ Additionally, I used the tones library to play sounds based on which sensor is p
 Finally, I had to create separate functions for each digit 0-9 I wanted displayed on the 7-segment display. I created each of these and made a case statement so that based on the score retrieved from the playfield controller each digit is collected and printed based off of the logic of the case statement. 
 
 ## Playfield Elements
+TinkerCad Wiring Diagram
+
+![image](https://github.com/agrosjean0/ECE484_Pinball_Group_Project/assets/85028735/c42f5140-3778-4dea-9c10-9c1c073af630)
+
+There are four IR sensors, each for detecting the ball's position on the playfield. The A5 and A4 wires are connected to the scoreboard Arduino to communicate the score and type of sensors that have been triggered. The code loaded on the left Arduino is called IR_playfield.ino, and the right Arduino is the relevant snippet of the scoreboard Arduino.
+
+Physical Playfield (Top)
+
+![image](https://github.com/agrosjean0/ECE484_Pinball_Group_Project/assets/85028735/5e0981d2-9e36-42b3-a49b-3928dcd4b508)
+
+The sensor near the flippers detects when the ball goes down the center, meaning the player loses 1 of their 3 lives until they run out and the game is over. There is also a sensor inside of the obstacle that can detect when the player hits the ball through the path. This one awards 1 point each time it is triggered. Each sensor uses its pin as a unique identifier, so that the game knows how to differentiate between every case.
+
+Physical Playfield (Bottom)
+
+![image](https://github.com/agrosjean0/ECE484_Pinball_Group_Project/assets/85028735/bd705565-bbad-44ff-9603-66283715ac5b)
+
+The two sensors near the holes detect when the user successfully hit the ball into the hole. The sensor at the top awards 1 point when triggered, but since the one at the bottom is more blocked by the obstacles, it awards 2 points. 
 
 ## Flippers
 
