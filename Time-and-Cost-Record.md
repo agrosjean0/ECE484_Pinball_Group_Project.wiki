@@ -14,6 +14,15 @@
 Total: 17.5 hours 
 
 ### Ethan
+* 4/4 - 2 hours
+* 4/11 - 2 hours
+* 4/18 - 2 hours
+* 4/25 - 3 hours
+* 5/2  - 1 hour
+* 5/6  - 2 hours
+* 5/9  - 4 hours
+<br>
+Total: 16 hours 
 
 ### Jimmy
 
@@ -22,12 +31,12 @@ Total: 17.5 hours
 ## Bill of Materials Spreadsheet
 |         Item          |  Qty  |  Total Cost |
 |-----------------------|-------|-------------|
-|     Arduino Uno       |   2   |    $55.20   |
+|     Arduino Uno       |   3   |    $82.80   |
 |     LCD Display       |   1   |    $ 8.99   |
 |   7-Segment Display   |   1   |    $ 1.50   |
 |        Piezo          |   1   |    $ 1.90   |
 |   220 kOhm Resistor   |   1   |    $ 0.90   |
-|       IR Sensors      |   4   |             |
+|       IR Sensors      |   4   |    $ 4.66   |
 |        Wires          |  N/A  |             |
 |     Hot Glue Gun      |   1   |             |
 |   Hot Glue Sticks     | 1 Bag |             |
