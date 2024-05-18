@@ -66,11 +66,10 @@ Pictured above (Label A) are the actuators which are mounted to the pinball mach
 ## Recycle System
 Introduction
 
-
 The pinball recovery device is an automated device based on Arduino. When the light sensor detects the whereabouts of the object, it will start the motor for transmission.
 
+Equipment list
 
-Equipment list.
 Motor: N20 Gear Motor DC 3V-6V Slow Speed Full Metal Gearbox.
 
 Motor driver: BOJACK L298N Motor DC Dual H-Bridge Motor Driver Controller Board Module Stepper.
@@ -78,9 +77,9 @@ Motor driver: BOJACK L298N Motor DC Dual H-Bridge Motor Driver Controller Board 
 Light sensor: TCRT5000 Infrared Reflective Sensor.
 
 
-Hardware connection.
-
+Hardware connection
 Connect the N20 motor to the Motor 1 and Motor 2 ports of the L298N motor drive.
+
 Connect the output pin of the TCRT5000 light sensor to the digital pin of the Arduino.
 
 # References
