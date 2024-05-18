@@ -64,13 +64,22 @@ In the diagram above each element of the Flipper system is labeled by color and 
 Pictured above (Label A) are the actuators which are mounted to the pinball machine using brass rods and healthy amounts of hot glue. The Arduino Uno controls the switching of all of the previously described relays. The program is a loop that first checks if the right button is being pressed if it is then between a series of delays the relays are arranged to pull the actuator back, fire it forward, and then pull it back again the loop then checks the condition of the left side. The program is named flippers.ino.
 
 ## Recycle System
-Introduction.
+Introduction
+
+
 The pinball recovery device is an automated device based on Arduino. When the light sensor detects the whereabouts of the object, it will start the motor for transmission.
+
+
 Equipment list.
 Motor: N20 Gear Motor DC 3V-6V Slow Speed Full Metal Gearbox.
+
 Motor driver: BOJACK L298N Motor DC Dual H-Bridge Motor Driver Controller Board Module Stepper.
+
 Light sensor: TCRT5000 Infrared Reflective Sensor.
+
+
 Hardware connection.
+
 Connect the N20 motor to the Motor 1 and Motor 2 ports of the L298N motor drive.
 Connect the output pin of the TCRT5000 light sensor to the digital pin of the Arduino.
 
