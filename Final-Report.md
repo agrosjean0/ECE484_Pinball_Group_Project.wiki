@@ -63,7 +63,7 @@ In the diagram above each element of the Flipper system is labeled by color and 
 
 Pictured above (Label A) are the actuators which are mounted to the pinball machine using brass rods and healthy amounts of hot glue. The Arduino Uno controls the switching of all of the previously described relays. The program is a loop that first checks if the right button is being pressed if it is then between a series of delays the relays are arranged to pull the actuator back, fire it forward, and then pull it back again the loop then checks the condition of the left side. The program is named flippers.ino.
 
-#Recycle System
+##Recycle System
 Design description of recycle system.
 Introduction.
 The pinball recovery device is an automated device based on Arduino. When the light sensor detects the whereabouts of the object, it will start the motor for transmission.
